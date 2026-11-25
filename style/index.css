@@ -1,0 +1,159 @@
+.first{
+    color: rgb(245, 152, 30);
+}
+.all{
+    color: #ffffff;
+    font-weight: 500;
+}
+.Header{
+       position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    
+    box-shadow: 0 3px  rgba(0,0,0,0.2);
+}
+.Anchor{
+   
+    display: flex;
+    padding-top: 500px;
+    
+    gap: 50px;
+    padding-top: 5px;
+    padding-right: 20px;
+    font-weight: bold;
+}
+.Anchor a{
+    
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+   
+}
+.Customer{
+    color: black;
+}
+
+
+
+
+
+
+
+
+.CartItem{
+     display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    
+}
+
+.Product {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+}
+
+.Product div {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.Product img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+.btn {
+    background-color: #f5981e;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+
+    
+}
+
+.btn:hover {
+    background-color: #e68910;
+}
+
+
+/* ///////////////////////////// */
+
+
+.CartTable {
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    text-align: center;
+}
+
+.CartTable th {
+    background-color: #1e293b;
+    color: white;
+    padding: 18px;
+}
+
+.CartTable td {
+    padding: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.CartTable tr:hover {
+    background-color: #bdd9f6;
+}
+
+.ButtonSize{
+    display: flex;
+    justify-content: center;
+   
+}
+
+
+
+
+
+.CartTotal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:60px;
+    padding-top: 20px;
+}
+
+
+
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+}
+
+
+form {
+    width: 350px;
+    padding: 25px;
+    margin: 30px auto 0;
+    border-radius: 10px;
+    box-shadow: 0  30px gray;
+}
+
+.Foot{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #334155;
+    color: white;
+    padding-top: 20px;
+    
+}
