@@ -1,0 +1,28 @@
+     body{
+       background-image: url("background.avif");
+       background-repeat: no-repeat;
+       background-size:cover;
+       background-position: center;
+      }  
+
+        .abc{
+        background-color: rgb(183, 202, 224);
+        width: 350px;
+        height: 250px;
+        margin: 50px auto;
+        padding: 50px;
+        border: 5px solid rgb(18, 18, 18);
+        border-radius: 10px;
+      }
+
+     header{
+        color: rgb(90, 36, 182);
+        text-align: center;
+     } 
+       p{
+        display: inline;
+      }
+
+      .error{
+        color: red;
+      }

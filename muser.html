@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Manage Users</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="validation.js" defer></script>
+    </head>
+    <body>
+         <header class="header2">
+        <h2>ShopEase</h2>
+
+        <nav>
+            <a >Profile</a>
+            <a href="admindashboard.html">Dashboard</a>
+            <a href="muser.html">Manage Users</a>
+            <a href="login.html">Logout</a>
+            <a href="announce.html">Announcement</a>
+        </nav>
+
+    </header>
+
+    <form id="muser" >
+
+        <h1>Manage Users</h1>
+        <p style="display: inline-block;">Add User :</p>
+            <button class="mbutton" type="button" id="addbutton">+ Add User</button>
+
+            <table border="1" id="utable">
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Action</th>
+                </tr>
+
+                  </tr>
+            <tr>
+                <td>Mahmudul Hasan</td>
+                <td>mahmudul@gmail.com</td>
+                <td>user</td>
+                <td><button class="mbutton ebutton" type="button" >Edit</button>
+                <button class="mbutton1 dbutton" type="button">Delete</button></td>
+            </tr>
+            <tr>
+                <td>Dip saha</td>
+                <td>dip@gmail.com</td>
+                <td>manager</td>
+                <td><button class="mbutton ebutton" type="button">Edit</button>
+                <button class="mbutton1 dbutton" type="button">Delete</button></td>
+            </tr>
+            <tr>
+                <td>Hasib</td>
+                <td>hasib@gmail.com</td>
+                <td>user</td>
+                <td><button class="mbutton ebutton" type="button">Edit</button>
+                <button class="mbutton1 dbutton" type="button">Delete</button></td>
+            </tr>
+            </table>
+    </form>
+    </body>
+</html>

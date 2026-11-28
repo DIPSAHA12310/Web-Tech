@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <link rel="stylesheet" href="style.css">
+     <script src="validation.js" defer></script>
+    </head>
+
+    <body>
+        <header class="header2">
+        <h2>ShopEase</h2>
+
+        <nav>
+            <a >Profile</a>
+            <a href="admindashboard.html">Dashboard</a>
+            <a href="muser.html">Manage Users</a>
+            <a href="login.html">Logout</a>
+            <a href="announce.html">Announcement</a>
+        </nav>
+        </header>
+         <form class="edituser" id ="edituser">
+        <h1>Edit User</h1>
+          <label for="role">Role</label>
+         <select name="role" id="role">
+                <option value="">Select Role</option>
+                <option value="User">User</option>
+                <option value="Manager">Manager</option>
+                <option value="Inventory Manager">Inventory Manager</option>
+               </select>
+               <br>
+               <span id="roleerror" class="error"></span>
+               <br>
+          
+         <label for="uname">Username</label>
+         <input type="text" id="uname">
+         <br>
+           <span id="usererror" class="error"></span>
+         <br>
+
+         <label for="nemail">Email</label>
+          <input type="email" id="nemail">
+          <br>
+          <span id="emailerror" class="error"></span>
+          <br>
+
+          <div class="buttoncon">
+          <button class="mbutton" type="submit">Update</button>
+          <button class="mbutton1" type="reset">Reset</button>
+        </div>
+         
+
+        </form>
+
+    </body>
+</html>
