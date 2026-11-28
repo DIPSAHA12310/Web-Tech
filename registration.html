@@ -1,46 +1,50 @@
 <!DOCTYPE html>
 <head>
-    <title>ShopEase</title>
-    <link rel="stylesheet" href="log.css">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 
-</style>
 </head>
 <body>
 
-        <header>
-           <h1>ShopEase</h1>
-          </header>
         
-    <form  class="abc">
+    <form  id="registrationForm" class="abc" method="POST">
      
                <label for="role">Your Role </label>
                <br>
                <input type="text" name="role" value="Customer" readonly>
                 
-               
                <br><br>
 
                <label for="username">Username </label> <br>
-               <input type="text" placeholder="Enter your full name " name="username" id="username">
+               <input type="text" id="username" name="username" placeholder="Enter your full Name">
+               <span id="usernameErr"></span>
                <br><br>
 
                <label for="email">Email Address </label> <br>
-               <input type="email" placeholder="Enter Your Email Address" name="email" id="email">
+               <input type="text" name="email" id="email" placeholder="Enter Your Email">
+               <span id="emailErr"></span>
                <br><br>
 
                <label for="pass">Password :</label> <br>
-               <input type="password" placeholder="Create your password" name="pass" id="pass">
-            
+               <input type="password" id="pass" name="pass" placeholder="Create your password">
+               <span id="passErr"></span>
                <br><br>
-                <label for="pass">Confirm Password :</label> <br>
-                <input type="password" placeholder="Re-enter your password" name="pass" id="pass">
+
+                <label for="confirmpass">Confirm Password :</label> <br>
+                <input type="password" id="confirmpass" name="confirmpass" placeholder="Re-enter your password">
+                <span id="confirmpassErr"></span>
+                <br><br>
 
                
-               <button>Register</button>
+               <button type="submit" id="submit">Register</button>
+               <button type="reset" id="reset">Reset</button>
                <br>
-               <p >Already have an account?</p> <a href="Login.html"><p style="color: blue;">Login</p></a>
+               <p style="display: inline;;">Already have an account?</p> <a href="Login.html"><p style="color: blue;">Login</p></a>
                
 
 </form>
+
+<script src="index.js"></script>
     
 </body>
+</html>

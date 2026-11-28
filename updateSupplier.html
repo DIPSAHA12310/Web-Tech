@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <heda>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href= "style.css">
+        <title>Update Supplier Form</title>
+    </heda>
+    <body>
+         <header>
+        <h2>ShopEase</h2>
+ 
+        <nav>
+            <a href="Inventory Manager Profile.html">Profile</a>
+            <a href="Inventory Dashboard.html">Inventory Dashboard</a>
+            <a href="Supplier Dashboard.html">Supplier Dashboard</a>
+            <a href="login.html">Logout</a>
+        </nav>
+ 
+    </header>
+    <br><br>
+
+    
+        <div style="padding-top: 20px;">
+                    
+            <form id="updateSupplierForm" method="POST">
+            <h1 id="headProAdd">Update Supplier Information</h1>
+
+            <fieldset>
+                
+                <legend>Update Information</legend> 
+
+
+            <div id="idDiv">
+                <label for="usid">Supplier ID</label>
+                <br>
+                <input type="text" name="usid" id="usid" class="id" placeholder="S01" readonly>
+                <span id="usidErr"></span>
+
+            </div>
+
+
+            <div id="nameDiv">
+                <label for="usname">Supplier Name*</label>
+                <br>
+                <input type="text" name="usname" id="usname" class="name" placeholder="Update Supplier Name">
+                <span id="usnameErr"></span>
+
+            </div>
+
+            <div id="scnameDiv"> 
+                <label for="uscname">Supplier Company Name*</label>
+                <br>
+                <input type="text" name="uscname" id="uscname" class="scname" placeholder="Update Supplier Company Name">
+                <span id="uscnameErr"></span>
+
+            </div>
+
+            <div id="emailDiv">
+                <label for="usemail">Supplier Email*</label>
+                <br>
+                <input type="text" name="usemail" id="usemail" class="semail" placeholder="Update your Email">
+                <span id="usemailErr"></span>
+
+            </div>
+
+            <div id="numDiv">
+                <label for="usnum">Update Supplier Contact*</label>
+                <br>
+                <input type="text" name="usnum" id="usnum" class="snum" placeholder="Update your Number">
+                <span id="usnumErr"></span>
+
+            </div>
+
+            <div id="catagoryDiv">
+                <label for="catagory">Product Catagory*</label>
+                <br>
+                
+                <select name="catagory" id="uscatagory" class="cata">
+                    <option value=" ">Select Catagory</option>
+
+                    <option value="Electronics">Electronics</option>
+
+                    <option value="Clothing">Clothing</option>
+
+                    <option value="Footwear">Footwear</option>
+
+                    <option value="Accessories">Accessories</option>
+
+                    <option value="Furniture">Furniture</option>
+
+                </select>
+                <span id="uscataErr"></span>
+
+            </div>
+
+
+            <button type="Submit" id= "submit">Update</button>
+            <button type="reset" id="reset">Reset</button>
+</fieldset>
+
+
+
+        </form>
+        </div>
+
+        <script src=index.js></script>
+
+    </body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href= "style.css">
+        <title>Add New Products</title>
+    </head>
+    <body>
+           <header>
+        <h2>ShopEase</h2>
+ 
+        <nav>
+            <a href="Inventory Manager Profile.html">Profile</a>
+            <a href="Inventory Dashboard.html">Inventory Dashboard</a>
+            <a href="Supplier Dashboard.html">Supplier Dashboard</a>
+            <a href="login.html">Logout</a>
+        </nav>
+ 
+    </header>
+    <br><br>
+
+
+        <div style="padding-top: 20px;">
+                    
+            <form id="additemForm" method="POST">
+            <h1 id="headProAdd">Add New Products</h1>
+
+            <fieldset>
+                
+                <legend>Product Information</legend> 
+
+
+            <div id="idDiv">
+                <label for="Pid">Product ID*</label>
+                <br>
+                <input type="text" name="Pid" id="Pid" class="Pid" placeholder="Enter Product ID">
+                <span id="PidErr"></span>
+
+            </div>
+
+
+            <div id="nameDiv">
+                <label for="Pname">Product Name*</label>
+                <br>
+                <input type="text" name="Pname" id="Pname" class="Pname" placeholder="Enter Product Name">
+                <span id="PnameErr"></span>
+
+            </div>
+
+            <div id="catagoryDiv">
+                <label for="catagory">Product Catagory*</label>
+                <br>
+                
+                <select name="catagory" id="pcatagory">
+                    <option value="">Select Catagory</option>
+
+                    <option value="Electronics">Electronics</option>
+
+                    <option value="Clothing">Clothing</option>
+
+                    <option value="Footwear">Footwear</option>
+
+                    <option value="Accessories">Accessories</option>
+
+                    <option value="Furniture">Furniture</option>
+
+                </select>
+                <span id="pcataErr"></span>
+
+            </div>
+
+            <div id="quantityDiv">
+                <label for="quantity">Product Quantity*</label>
+                <br>
+                <input type="number" id="pquantity" class="quantity" placeholder="Enter quantity" min="0">
+                <span id="pquantityErr"></span>
+
+            </div>
+
+            <div id="satusDiv">
+                <label for="status">Product Status*</label>
+                <br>
+                
+                <select name="status" id="pstatus">
+                    <option value="">Select Status</option>
+
+                    <option value="In Stock">In Stock</option>
+
+                    <option value="Low Stock">Low Stock</option>
+
+                    <option value="Out of Stock">Out of Stock</option>
+
+                </select>
+                <span id="pstatusErr"></span>
+            </div>
+
+            <div id="priceDiv">
+                <label for="price">Product Price*</label>
+                <br>
+                <input type="number" name="price" id="pprice" class="price" placeholder="Enter Product Price">
+                <span id="ppriceErr"></span>
+
+            </div>
+
+
+            <button type="Submit" id= "submit">Add</button>
+            <button type="reset" id="reset">Reset</button>
+</fieldset>
+
+
+
+        </form>
+        </div>
+<script src="index.js"></script>
+
+        
+    </body>
+</html>
