@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="EmployeeEdit.css">
+</head>
+<body>
+    <div class="form-employeeEdit">
+    <h2>Edit Employee Information</h2>
+
+    <form action="employee.html" method="get">
+
+        <label>Employee ID:</label><br>
+        <input type="text" value="E001" readonly>
+
+        <br><br>
+
+        <label>Name:</label><br>
+        <input type="text" value="Rahim" required>
+
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" value="rahim@gmail.com" required>
+
+        <br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" value="01712345678" required>
+
+        <br><br>
+
+        <label>Position:</label><br>
+        <select>
+            <option selected>Developer</option>
+            <option>Designer</option>
+            <option>Sales Executive</option>
+            <option>Customer Support</option>
+        </select>
+
+        <br><br>
+
+        <label>Joining Date:</label><br>
+        <input type="date" value="2025-01-15">
+
+        <br><br>
+
+        <label>Status:</label><br>
+        <input type="radio" name="status" checked> Active
+        <input type="radio" name="status"> Inactive
+
+        <br><br>
+<button type="submit" class="btn update">Update Employee</button>
+
+<button type="reset" class="btn reset">Reset</button>
+
+<a class="btn cancel" href="employee.html">Cancel</a>
+    </form>
+    </div>
+
+</body>
+</html>

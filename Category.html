@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Product Category</title>
+    <link rel="stylesheet" href="Category.css">
+</head>
+<body> 
+    <div class="Category">
+     <h2>Manage Product Category</h2>
+    <p>Assign products to Food or Non-Food category.</p>
+</div>
+    <form action="product.html" onsubmit="return formValidation()">
+
+        <label>Product Name:</label><br>
+        <select name="product" id="product">
+            <option value="">Select Product</option>
+            <option>Rice</option>
+            <option>Milk</option>
+            <option>T-Shirt</option>
+            <option>Shampoo</option>
+        </select>
+        <span id="product-err" class="err-msg"></span>
+
+        <br><br>
+
+        <label>Select Category:</label><br>
+        <select name="category" id="category">
+            <option value="">Select Category</option>
+            <option>Food</option>
+            <option>Non-Food</option>
+        </select>
+         <span id="category-err" class="err-msg"></span>
+        <br><br>
+
+        <label>Description:</label><br>
+        <textarea name="description" id="description"
+        placeholder="Enter description"></textarea>
+        <span id="description-err" class="err-msg"></span>
+        <br><br>
+
+        <button type="submit">Assign Category</button>
+        <button type="reset">Cancel</button>
+
+    </form>
+   <script src="Category.js"></script>
+</body>
+</html>

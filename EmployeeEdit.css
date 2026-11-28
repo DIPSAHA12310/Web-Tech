@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+.form-employeeEdit {
+     width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color:rgb(50, 162, 112);;
+    border-radius: 8px;
+
+}
+h2 {
+    text-align: center;
+    color: blue;
+}
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* Update Button */
+.update {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Reset Button */
+.reset {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Cancel Button */
+.cancel {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Hover */
+.btn:hover {
+    opacity: 0.8;
+}

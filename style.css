@@ -1,0 +1,261 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: lightgray;
+    color: black;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: navy;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.brand span {
+    color: lightgreen;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.manager-label {
+    color: white;
+}
+
+.logout-btn {
+    background: blue;
+    color: white;
+    padding: 9px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    min-height: 70vh;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: blue;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    color: navy;
+    font-size: 28px;
+}
+
+.muted {
+    color: brown;
+    margin-top: 7px;
+    font-size: 16px;
+}
+
+/* Summary Cards */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-radius: 8px;
+}
+
+.summary-icon {
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.purple {
+    background: lavender;
+    color: purple;
+}
+
+.green {
+    background: lightgreen;
+    color: green;
+}
+
+.orange {
+    background: lightyellow;
+    color: orange;
+}
+
+.summary-card p {
+    color: gray;
+    font-size: 13px;
+}
+
+.summary-card strong {
+    font-size: 23px;
+    color: navy;
+}
+
+/* Product Section */
+.filter-panel {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+}
+
+.filter-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: navy;
+    font-size: 20px;
+}
+
+.search-box {
+    border: 1px solid lightgray;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+/* Filter Buttons */
+.filter-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.filter-btn {
+    background: white;
+    color: blue;
+    border: 1px solid blue;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: blue;
+    color: white;
+}
+
+/* Product Table */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: lightblue;
+    color: navy;
+    padding: 13px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid lightgray;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: whitesmoke;
+}
+
+.product-thumb {
+    display: inline-block;
+    padding: 8px;
+    margin-right: 8px;
+    border-radius: 5px;
+}
+
+.rice {
+    background: lightyellow;
+    color: orange;
+}
+
+.milk {
+    background: lightblue;
+    color: blue;
+}
+
+.tshirt {
+    background: lightgreen;
+    color: green;
+}
+
+.shampoo {
+    background: lavender;
+    color: purple;
+}
+
+.type-badge {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.food {
+    background: lightgreen;
+    color: green;
+}
+
+.nonfood {
+    background: lightyellow;
+    color: orange;
+}
+
+.price {
+    color: navy;
+    font-weight: bold;
+}
+
+
+

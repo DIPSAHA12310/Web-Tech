@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="Employee.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>
+            <a class="brand" href="product.html">
+                Shop<span>Ease</span>
+            </a>
+        </h2>
+
+        <nav>
+            <span>Manager Panel</span>
+            <a href="product.html">Dashboard</a>
+            <a href="employee.html">Employee Management</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <div class="employee">
+        <h2>Employee Management</h2>
+        <h3>Add New Employee</h3>
+    </div>
+
+    <form class="form" action="dashboard.html" onsubmit="return formValidation()">
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" id="name" placeholder ="Enter employee name">
+        <span id="name-err" class="err-msg"></span>
+        <br>
+        
+        <label>Email:</label><br>
+        <input type="email" name="email" id="email"  placeholder="Enter email address" >
+        <span id="email-err" class="err-msg"></span>
+        <br>
+        
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" id="phoneNumber" placeholder="Enter phone number"><br>
+        <span id="number-err" class="err-msg"></span>
+
+        <label>Position:</label><br>
+        <select name="position" id="position">
+            <option value="">Select Position</option>
+            <option>Developer</option>
+            <option>Designer</option>
+            <option>Sales Executive</option>
+            <option>Customer Support</option>
+        </select>
+        <span id="position-err" class="err-msg"></span>
+          <br>
+
+        <label>Joining Date:</label><br>
+        <input type="date" name="joining_date" id="joining_date"><br>
+          <span id="date-err" class="err-msg"></span>
+          <br>
+
+        <label>Status:</label><br>
+        <input type="radio" name="status" id="active" value="Active"> Active
+        <input type="radio" name="status" id="inactive" value="Inactive"> Inactive
+        <span id="status-err" class="err-msg"></span>
+        <br><br>
+
+        <button type="submit">Add Employee</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <h3>Employee List</h3>
+
+    <div>
+        <table border="1">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Position</th>
+                <th>Joining Date</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>E001</td>
+                <td>Rahim</td>
+                <td>rahim@gmail.com</td>
+                <td>01712345678</td>
+                <td>Developer</td>
+                <td>2025-01-15</td>
+                <td>Active</td>
+                <td>
+                    <a href="EmployeeEdit.html">Edit</a>
+                    <a href="EmployeeDelete.html">Delete</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>E002</td>
+                <td>Karim</td>
+                <td>karim@gmail.com</td>
+                <td>01812345678</td>
+                <td>Designer</td>
+                <td>2025-02-10</td>
+                <td>Active</td>
+                <td>
+                    <a href="EmployeeEdit.html">Edit</a>
+                    <a href="EmployeeDelete.html">Delete</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script src="Employee.js"></script>
+</body>
+</html>

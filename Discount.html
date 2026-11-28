@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Document</title>
+    <link rel="stylesheet" href="Discount.css">
+</head>
+<body>
+    <div class="form-container">
+    <h2>Create Discount</h2>
+    <p>Add a discount for Product</p>
+    <form action="" onsubmit="return formValidation()">
+        <label>Discount Name</label>
+     <input type="text" id="productName"  placeholder="Enter product name">
+     <span id="name-err" class="err-msg"></span>
+     <br>
+
+     <label>Discount (%)</label>
+     <input type="number"  id="discount" placeholder="Enter discount percentage">
+     <span id="discount-err" class="err-msg"></span>
+     <br><br>
+
+     <label>Start Date</label>
+     <input type="date" id="startDate">
+     <span id="start-err" class="err-msg"></span>
+     <br>
+
+      <label>End Date</label>
+        <input type="date" id="endDate">
+        <span id="end-err" class="err-msg"></span>
+        <br>
+
+        <button type="submit">Create Discount</button>
+        <button type="reset">Cencel</button>
+    </form>
+    </div>
+
+    <script src="Discount.js"></script>
+</body>
+</html>

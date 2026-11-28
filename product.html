@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Product Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+
+        <a class="brand" href="product.html">
+            Shop<span>Ease</span>
+        </a>
+
+        <nav class="header-nav">
+
+            <span class="manager-label">
+                Manager Panel
+            </span>
+
+            <a class="logout-btn" href="Category.html">Category</a>
+
+            <a class="logout-btn"  href="Employee.html">Employee Management</a>
+
+
+            <a class="logout-btn" href="index.html">
+                Logout
+            </a>
+
+            <a class="logout-btn" href="Profile.html">Profile</a>
+
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+
+            <div>
+                <p class="eyebrow">
+                    MANAGER / PRODUCTS
+                </p>
+
+                <h1 style="padding-top: 20px;">Product Management</h1>
+
+                <p class="muted">
+                    View and manage food and non-food product information.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="summary-grid" >
+
+            <div class="summary-card">
+
+                <span class="summary-icon purple">
+                    ▦
+                </span>
+
+                <div>
+                    <p>Total Products</p>
+                    <strong>4</strong>
+                </div>
+
+           </div>
+
+
+            <div class="summary-card">
+
+                <span class="summary-icon green">
+                    ♨
+                </span>
+
+                <div>
+                    <p>Food Products</p>
+                    <strong>2</strong>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <span class="summary-icon orange">
+                    ▣
+                </span>
+
+                <div>
+                    <p>Non-Food Products</p>
+                    <strong>2</strong>
+                </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- Product List Section -->
+
+        <section class="filter-panel">
+
+            <div class="filter-heading">
+
+                <div>
+                    <h2>All Products</h2>
+
+                    <p class="muted">
+                        Sample product records for your project
+                    </p>
+                </div>
+
+                <label class="search-box">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        placeholder="Search product (visual only)"
+
+                    >
+
+                </label>
+
+            </div>
+
+
+           <!-- Product Filters -->
+<div class="filter-row">
+
+    <button class="filter-btn active" type="button">
+        All Products
+    </button>
+
+    <button class="filter-btn" type="button">
+        Food
+    </button>
+
+    <button class="filter-btn" type="button">
+        Non-Food
+    </button>
+
+</div>
+
+
+            <!-- Product Table -->
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Description</th>
+                            <th>Type</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                        
+                        </tr>
+                    </thead>
+
+
+                    <tbody>
+
+                        <!-- Product 1 -->
+                        <tr>
+
+                            <td>
+                                <span class="product-thumb rice">R</span>
+                                <strong>Rice</strong>
+                            </td>
+
+                            <td>Premium quality rice</td>
+
+                            <td>
+                                <span class="type-badge food">
+                                    Food
+                                </span>
+                            </td>
+
+                            <td>Grocery</td>
+
+                            <td class="price">৳80</td>
+
+
+                        </tr>
+
+
+                        <!-- Product 2 -->
+                        <tr>
+
+                            <td>
+                                <span class="product-thumb milk">M</span>
+                                <strong>Milk</strong>
+                            </td>
+
+                            <td>Fresh cow milk</td>
+
+                            <td>
+                                <span class="type-badge food">
+                                    Food
+                                </span>
+                            </td>
+
+                            <td>Dairy</td>
+
+                            <td class="price">৳90</td>
+
+                        </tr>
+
+
+                        <!-- Product 3 -->
+                        <tr>
+
+                            <td>
+                                <span class="product-thumb tshirt">T</span>
+                                <strong>T-Shirt</strong>
+                            </td>
+
+                            <td>Comfortable cotton T-shirt</td>
+
+                            <td>
+                                <span class="type-badge nonfood">
+                                    Non-Food
+                                </span>
+                            </td>
+
+                            <td>Clothing</td>
+
+                            <td class="price">৳500</td>
+
+                        </tr>
+
+
+                        <!-- Product 4 -->
+                        <tr>
+
+                            <td>
+                                <span class="product-thumb shampoo">S</span>
+                                <strong>Shampoo</strong>
+                            </td>
+
+                            <td>Hair care shampoo</td>
+
+                            <td>
+                                <span class="type-badge nonfood">
+                                    Non-Food
+                                </span>
+                            </td>
+
+                            <td>Personal Care</td>
+
+                            <td class="price">৳250</td>
+
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        2026 ShopEase | Manager Panel
+    </footer>
+
+</body>
+
+</html>
