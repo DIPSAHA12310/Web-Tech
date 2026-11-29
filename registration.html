@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+      <header>
+        <h2>ShopEase</h2>
+ 
+        
+    </header><br><br>
+        
+    <form  id="registrationForm" class="abc" method="POST">
+
+
+     
+               <label for="role">Your Role </label>
+               <br>
+               <input type="text" name="role" value="Customer" readonly>
+                
+               <br><br>
+
+               <label for="username">Username </label> <br>
+               <input type="text" id="username" name="username" placeholder="Enter your full Name">
+               <span id="usernameErr"></span>
+               <br><br>
+
+               <label for="email">Email Address </label> <br>
+               <input type="text" name="email" id="email" placeholder="Enter Your Email">
+               <span id="emailErr"></span>
+               <br><br>
+
+               <label for="pass">Password :</label> <br>
+               <input type="password" id="pass" name="pass" placeholder="Create your password">
+               <span id="passErr"></span>
+               <br><br>
+
+                <label for="confirmpass">Confirm Password :</label> <br>
+                <input type="password" id="confirmpass" name="confirmpass" placeholder="Re-enter your password">
+                <span id="confirmpassErr"></span>
+                <br>
+
+               <button type="submit" id="submit" class="mbutton">Register</button>
+               <button type="reset" id="reset" class="mbutton1">Reset</button>
+               
+               <p>Already have an account?</p> 
+               <a href="Login.html"><p style="color: blue;">Login</p></a>
+               
+
+</form>
+
+ <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+
+<script src="index.js"></script>
+    
+</body>
+</html>

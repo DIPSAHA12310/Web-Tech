@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href= "style.css">
+        <title>Update Products Info Form</title>
+    </head>
+    <body>
+           <header>
+        <h2>ShopEase</h2>
+ 
+        <nav>
+            <a href="Inventory Manager Profile.html">Profile</a>
+            <a href="Inventory Dashboard.html">Inventory Dashboard</a>
+            <a href="Supplier Dashboard.html">Supplier Dashboard</a>
+            <a href="login.html">Logout</a>
+        </nav>
+ 
+    </header>
+    <br><br>
+
+
+        <div style="padding-top: 20px;">
+                    
+            <form id="updateProductForm" class="updateProduct" method="POST">
+            <h1 id="headProAdd">Update Products Information</h1>
+
+            <fieldset>
+                
+                <legend>Update Information</legend> 
+
+
+            <div id="idDiv">
+                <label for="uPid">Product ID*</label>
+                <br>
+                <input type="text" name="uPid" id="uPid" class="id" placeholder="P01" readonly>
+                <span id="uPidErr" class="error"></span>
+
+            </div>
+
+
+            <div id="nameDiv">
+                <label for="uPname">Product Name*</label>
+                <br>
+                <input type="text" name="Pname" id="uPname" class="name" placeholder="Enter Product Name">
+                <span id="uPnameErr" class="error"></span>
+
+            </div>
+
+            <div id="catagoryDiv">
+                <label for="catagory">Product Catagory*</label>
+                <br>
+                
+                <select name="catagory" id="upcatagory" class="cata">
+                    <option value="">Select Catagory</option>
+
+                    <option value="Electronics">Electronics</option>
+
+                    <option value="Clothing">Clothing</option>
+
+                    <option value="Footwear">Footwear</option>
+
+                    <option value="Accessories">Accessories</option>
+
+                    <option value="Furniture">Furniture</option>
+
+                </select>
+                <span id="upcataErr" class="error"></span>
+
+            </div>
+
+            <div id="quantityDiv">
+                <label for="uPquantity">Product Quantity*</label>
+                <br>
+                <input type="number" id="uPquantity" name="uPquantity" class="quantity" placeholder="Update quantity" min="0" max="100">
+                <span id="uPquantityErr" class="error"></span>
+
+            </div>
+
+            <div id="satusDiv">
+                <label for="status">Product Status*</label>
+                <br>
+                
+                <select name="status" id="upstatus">
+                    <option value="">Select Status</option>
+
+                    <option value="In Stock">In Stock</option>
+
+                    <option value="Low Stock">Low Stock</option>
+
+                    <option value="Out of Stock">Out of Stock</option>
+
+                </select>
+                <span id="upstatusErr" class="error"></span>
+            </div>
+
+            <div id="priceDiv">
+                <label for="uprice">Product Price*</label>
+                <br>
+                <input type="number" name="uprice" id="uprice" class="price" placeholder="Update Product Price">
+                <span id="upriceErr" class="error"></span>
+
+            </div>
+
+
+            <button type="Submit" id= "submit" class="mbutton">Update</button>
+            <button type="reset" id="reset" class="mbutton1">Reset</button>
+</fieldset>
+
+
+
+        </form>
+        </div>
+
+         <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+
+<script src="index.js"></script>
+        
+    </body>
+</html>

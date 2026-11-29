@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <heda>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href= "style.css">
+        <title>Add Supplier Form</title>
+    </heda>
+    <body>
+         <header>
+        <h2>ShopEase</h2>
+ 
+        <nav>
+            <a href="Inventory Manager Profile.html">Profile</a>
+            <a href="Inventory Dashboard.html">Inventory Dashboard</a>
+            <a href="Supplier Dashboard.html">Supplier Dashboard</a>
+            <a href="login.html">Logout</a>
+        </nav>
+ 
+    </header>
+    <br><br>
+
+    
+        <div style="padding-top: 20px;">
+                    
+            <form id="addSupplierForm" class="addSupplier" method="POST">
+            <h1 id="headProAdd">Add New Supplier Info</h1>
+
+            <fieldset>
+                
+                <legend>Supplier Information</legend> 
+
+
+            <div id="idDiv">
+                <label for="sid">Supplier ID*</label>
+                <br>
+                <input type="text" name="sid" id="sid" class="sid" placeholder="Enter Supplier ID">
+                <span id="sidErr" class="error"></span>
+
+            </div>
+
+
+            <div id="nameDiv">
+                <label for="sname">Supplier Name*</label>
+                <br>
+                <input type="text" name="sname" id="sname" class="sname" placeholder="Enter Supplier Name">
+                <span id="snameErr" class="error"></span>
+
+            </div>
+
+            <div id="scnameDiv">
+                <label for="scname">Supplier Company Name*</label>
+                <br>
+                <input type="text" name="scname" id="scname" class="scname" placeholder="Enter Supplier Company Name">
+                <span id="scnameErr" class="error"></span>
+
+            </div>
+
+            <div id="emailDiv">
+                <label for="semail">Supplier Email*</label>
+                <br>
+                <input type="text" name="semail" id="semail" class="email" placeholder="Enter your Email">
+                <span id="semailErr" class="error"></span>
+
+            </div>
+
+            <div id="numDiv">
+                <label for="snum">Supplier Contact Number*</label>
+                <br>
+                <input type="text" name="snum" id="snum" class="snum" placeholder="Enter your Number">
+                <span id="snumErr" class="error"></span>
+
+            </div>
+
+            <div id="catagoryDiv">
+                <label for="catagory">Product Catagory*</label>
+                <br>
+                
+                <select name="catagory" id="spcatagory">
+                    <option value=" ">Select Catagory</option>
+
+                    <option value="Electronics">Electronics</option>
+
+                    <option value="Clothing">Clothing</option>
+
+                    <option value="Footwear">Footwear</option>
+
+                    <option value="Accessories">Accessories</option>
+
+                    <option value="Furniture">Furniture</option>
+
+                </select>
+                <span id="spcataErr" class="error"></span>
+
+            </div>
+
+
+            <button type="Submit" id= "submit" class="mbutton">Add</button>
+            <button type="reset" id="reset" class="mbutton1">Reset</button>
+</fieldset>
+
+
+
+        </form>
+        </div>
+
+         <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+
+        <script src="index.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,181 @@
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    display: flex;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+ 
+}
+ 
+h2{
+    margin: 0;
+}
+
+h1{
+  margin: 0;
+  text-align: center;
+  margin-top: 50px;
+}
+
+nav {
+ margin-left:auto ;
+    }
+ 
+nav a {
+  color: white;
+  margin-left: 15px;
+  padding: 5px;
+    }
+nav a:hover {
+    background-color: rgb(118, 101, 192);
+}
+
+.Foot{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #334155;
+    color: white;
+    padding-top: 20px;
+   
+}
+
+
+body{
+  background-image: url("background.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+      
+}  
+
+.abc{
+  background-color: rgb(183, 202, 224);
+  width: 350px;
+  height: 400px;
+  margin: 100px auto;
+  padding: 50px;
+  border: 5px solid rgb(18, 18, 18);
+  border-radius: 10px;
+}
+
+.regHead{
+  color: rgb(90, 36, 182);
+  text-align: center;
+} 
+
+table {
+  width: 100%;
+  margin-top: 15px;
+}
+ 
+th {
+  background-color: #1e293b;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+td{
+  background-color: white;
+  color: black;
+  padding: 10px;
+}
+      
+form {
+background-color: rgb(183, 202, 224);;
+}
+
+.mbutton{
+  background-color: white;
+  padding: 10px;
+  color: black;
+  margin-top: 10px;
+  display: inline-block;
+}
+.mbutton:hover{
+  background-color:  rgb(118, 101, 192);
+}
+
+.sbtn{
+  background-color: white;
+  padding: 10px;
+  color: black;
+  margin-top: 10px;
+  display: inline-block;
+}
+.sbtn:hover{
+  background-color:  rgb(46, 155, 119);
+}
+
+ 
+.mbutton1{
+  background-color: white;
+  padding: 10px;
+  color: black;
+  margin-top: 10px;
+  display: inline-block;
+}
+.mbutton1:hover{
+  background-color: red;
+}
+
+.addSupplier{
+  background-color: rgb(183, 202, 224);
+  width:25%;
+  border-radius: 10px;
+  margin: 50px auto;
+  padding: 20px 50px 50px 50px;
+  border: 5px solid rgb(18, 18, 18);
+}
+
+.addProduct{
+  background-color: rgb(183, 202, 224);
+  width:25%;
+  border-radius: 10px;
+  margin: 50px auto;
+  padding: 20px 50px 50px 50px;
+  border: 5px solid rgb(18, 18, 18);
+}
+
+ .updateProduct{
+  background-color: rgb(183, 202, 224);
+  width:25%;
+  margin: 120px auto;
+  padding: 20px 50px 50px 50px;
+  border: 5px solid rgb(18, 18, 18);
+  border-radius: 10px;
+}
+
+ .updateSupplier{
+  background-color: rgb(183, 202, 224);
+  width:25%;
+  margin: 120px auto;
+  padding: 20px 50px 50px 50px;
+  border: 5px solid rgb(18, 18, 18);
+  border-radius: 10px;
+}
+
+.error{
+  color: red;
+}
+
+div{
+  padding-bottom: 10px;
+}
+
+fieldset {
+border: 1px solid #999;
+padding: 15px;
+}
+
+legend {
+font-weight: bold;
+}
+
