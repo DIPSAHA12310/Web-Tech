@@ -1,3 +1,4 @@
+
 .first{
     color: rgb(245, 152, 30);
 }
@@ -8,6 +9,7 @@
 .Header{
        position: fixed;
     top: 0;
+    left:0;
     width: 100%;
     background-color: #1e293b;
     display: flex;
@@ -15,7 +17,7 @@
     align-items: center;
     padding: 0 25px;
     
-    box-shadow: 0 3px  rgba(0,0,0,0.2);
+    
 }
 .Anchor{
    
@@ -34,6 +36,9 @@
     padding: 10px;
    
 }
+.Anchor a:hover{
+    background-color: blueviolet;
+}
 .Customer{
     color: black;
 }
@@ -41,7 +46,9 @@
 
 
 
-
+#CheakoutForm{
+    background-color:  rgb(183, 202, 224);
+}
 
 
 
@@ -82,7 +89,7 @@
     display: flex;
     background-color: #f5981e;
     color: white;
-    padding: 20px;
+   padding: 10px;
     border-radius: 5px;
     font-weight: bold;
     margin: 18px auto 3px;
@@ -92,11 +99,11 @@
 }
 
 .btn:hover {
-    background-color: #e68910;
+   background-color: blueviolet;
 }
 
 
-/* ///////////////////////////// */
+
 
 
 #totalBox {
@@ -110,7 +117,7 @@
 
 table {
     width: 100%;
-    border-collapse: collapse;
+   
 }
 
 th, td {
@@ -129,23 +136,11 @@ th {
     margin-bottom: 20px;
 }
 
-.ButtonSize{
-    display: flex;
-    justify-content: center;
-   
-}
-
-
-
-
-
-
-
 
 h1 {
     text-align: center;
     margin-top: 40px;
-    color:blueviolet
+    color:#1e293b;
 }
 
 
@@ -175,8 +170,22 @@ form {
 
 .ADDClass {
     border: 4px solid olive;
-    background-color: darkgray;
+    background-color:  rgb(183, 202, 224);
     width: 350px;
     margin:50px auto 0 ;
     padding: 20px;
+}
+
+
+/* /////////////////Contact */
+
+#ContactForm {
+    width: 400px;
+    margin: 30px auto;
+}
+#ContactForm textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
 }

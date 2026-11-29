@@ -13,6 +13,7 @@ let showQuantity = document.getElementById("showQuantity");
 let showTotal = document.getElementById("showTotal");
 const CheakoutForm = document.getElementById("CheakoutForm")
 const PasswordForm = document.getElementById("PasswordForm")
+const ContactForm = document.getElementById("ContactForm");
  
 if (addForm) {
 
@@ -26,19 +27,24 @@ if (addForm) {
         event.preventDefault();
 
         if (!Product_Name.value || !Price.value || !Product_Quantity.value) {
-            alert("Please Fill up the Form");
+            alert("Please Fill Out the Form");
             return;
         }
+        
         addForm.addEventListener("input",function(e){
                e.preventDefault();
+              
                 if (Product_Quantity.value < 1) {
         Product_Quantity.value = 1;
     }
 
+
                else{
                 Product_Quantity.value
                }
+
         })
+
        
 
         let total = Price.value * Product_Quantity.value;
@@ -60,13 +66,6 @@ if (addForm) {
 }
 
 
-
-
-
-
-
-
-
 if(CheakoutForm){
     const FullName = document.getElementById("FullName")
 const Address = document.getElementById("Address")
@@ -74,7 +73,7 @@ const Phone = document.getElementById("Phone")
 CheakoutForm.addEventListener("submit",function(event){
     event.preventDefault()
     if(!FullName.value || !Address.value ||! Phone.value){
-        alert("Fill up the form")
+        alert("Please Fill Out the Form")
     }
      else if (Phone.value.length !== 11) {
             alert("Please Enter Valid Phone Number");
@@ -92,7 +91,7 @@ if(PasswordForm){
     PasswordForm.addEventListener("submit",function(event){
         event.preventDefault();
   if(!email.value||!New_Password.value||!Confirm_Password.value){
-        alert("Please Fill up the from")
+        alert("Please Fill Out the Form")
     }
      else if(New_Password.value!==Confirm_Password.value){
         alert("Password does not match")
@@ -106,4 +105,29 @@ alert("Must Contain 4 letter")
     }
     })
   
+}
+
+
+if(ContactForm){
+    const ContactName = document.getElementById("ContactName");
+    const ContactEmail = document.getElementById("ContactEmail");
+    const Subject = document.getElementById("Subject");
+    const Message = document.getElementById("Message");
+
+    ContactForm.addEventListener("submit",function(event){
+        event.preventDefault();
+
+        if(!ContactName.value || !ContactEmail.value || !Subject.value || !Message.value){
+            alert("Please Fill Out the Form");
+        }
+        else if(ContactName.value.length < 3){
+            alert("Name Must Contain 3 Characters");
+        }
+        else if(Message.value.length < 10){
+            alert("Message Must Contain 10 Characters");
+        }
+        else{
+            alert("Your Message Sent Successfully");
+        }
+    });
 }
