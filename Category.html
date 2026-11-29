@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Product Category</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        body {
+            background: url("background 1.avif");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body> 
+    <header class="header">
+        <h2>
+            <a class="brand" href="product.html">
+                Shop<span>Ease</span>
+            </a>
+        </h2>
+
+        <nav class = "link">
+            <span>Manager Panel</span>
+            <a class="logout-btn" href="product.html">Dashboard</a>
+            <a class="logout-btn" href="employee.html">Employee Management</a>
+            <a style="margin-right: 80px;" class="logout-btn" href="login.html">Logout</a>
+
+        </nav>
+    </header>
+
+    
+    <form class="category-form" action="product.html" onsubmit="return formValidation()">
+
+        <label>Product Name:</label><br>
+        <select name="product" id="product">
+            <option value="">Select Product</option>
+            <option>Rice</option>
+            <option>Milk</option>
+            <option>T-Shirt</option>
+            <option>Shampoo</option>
+        </select>
+        <span id="product-err" class="err-msg"></span>
+
+        <br><br>
+
+        <label>Select Category:</label><br>
+        <select name="category" id="category">
+            <option value="">Select Category</option>
+            <option>Food</option>
+            <option>Non-Food</option>
+        </select>
+         <span id="category-err" class="err-msg"></span>
+        <br><br>
+
+        <label>Description:</label><br>
+        <textarea name="description" id="description"
+        placeholder="Enter description"></textarea>
+        <span id="description-err" class="err-msg"></span>
+        <br><br>
+
+        <button type="submit" class="logout-btn">Assign Category</button>
+        <button type="reset" class="logout-btn">Cancel</button>
+
+    </form>
+   <script src="Category.js"></script>
+
+   <!-- Footer -->
+    <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+</body>
+</html>

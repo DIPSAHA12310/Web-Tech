@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d3d3d3;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: navy;
+}
+
+p {   text-align: center;
+    color: brown;
+}
+.category {
+    text-align: center;
+}
+/* Form */
+form {
+    background-color: white;
+    width: 400px;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 20px auto;
+}
+
+/* Label */
+label {
+    font-weight: bold;
+}
+
+/* Input */
+select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+/* Button */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: red;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+.err-msg {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 3px;
+}

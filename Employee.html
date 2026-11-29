@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        body {
+            background: url("background 1.avif");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .err-msg {
+            color: red;
+            font-size: 13px;
+        }
+
+        #table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 80%;
+            background: white;
+            color: black;
+        }
+
+        #table th, #table td {
+            padding: 10px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        .list {
+            text-align: center;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h2>
+            <a class="brand" href="product.html">
+                Shop<span>Ease</span>
+            </a>
+        </h2>
+
+        <nav class="link">
+            <span>Manager Panel</span>
+            <a class="logout-btn" href="product.html">Dashboard</a>
+            <a class="logout-btn" href="employee.html">Employee Management</a>
+            <a class="logout-btn" href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <!-- Employee Form -->
+    <div class="employee">
+        <h2>Employee Management</h2>
+        <h3>Add New Employee</h3>
+    </div>
+
+    <form class="employee-form" onsubmit="return formValidation()">
+
+        <label>Full Name:</label><br>
+        <input type="text" id="name" placeholder="Enter employee name">
+        <span id="name-err" class="err-msg"></span>
+        <br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email" placeholder="Enter email address">
+        <span id="email-err" class="err-msg"></span>
+        <br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" id="phoneNumber" placeholder="Enter phone number">
+        <span id="number-err" class="err-msg"></span>
+        <br>
+
+        <label>Position:</label><br>
+        <select id="position">
+            <option value="">Select Position</option>
+            <option>Developer</option>
+            <option>Designer</option>
+            <option>Sales Executive</option>
+            <option>Customer Support</option>
+        </select>
+        <span id="position-err" class="err-msg"></span>
+        <br>
+
+        <label>Joining Date:</label><br>
+        <input type="date" id="joining_date">
+        <span id="date-err" class="err-msg"></span>
+        <br><br>
+
+        <button type="submit" class="logout-btn">Add Employee</button>
+        <button type="reset" class="logout-btn">Reset</button>
+
+    </form>
+
+    <!-- Employee List -->
+    <h3 class="list">Employee List</h3>
+
+    <table id="table" hidden>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Position</th>
+            <th>Joining Date</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td id="ShowID"></td>
+            <td id="ShowName"></td>
+            <td id="ShowEmail"></td>
+            <td id="ShowPhone"></td>
+            <td id="ShowPosition"></td>
+            <td id="ShowDate"></td>
+            <td id="ShowStatus"></td>
+
+            <td>
+                <a class="logout-btn" href="EmployeeEdit.html">Edit</a>
+                <a class="logout-btn" href="EmployeeDelete.html">Delete</a>
+            </td>
+        </tr>
+
+    </table>
+
+    <script src="Employee.js"></script>
+
+    
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Employee</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        body {
+            background: url("background 1.avif");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+     <header class="header">
+        <h2 class="">
+            <a class="brand" href="product.html">
+                Shop<span>Ease</span>
+            </a>
+        </h2>
+
+        <nav class = "link">
+            <span>Manager Panel</span>
+            <a class="logout-btn" href="product.html">Dashboard</a>
+            <a class="logout-btn" href="employee.html">Employee Management</a>
+            <a style="margin-right: 80px;" class="logout-btn" href="login.html">Logout</a>
+
+        </nav>
+    </header>
+
+    <div >
+    <h2>Edit Employee Information</h2>
+
+   <form class="form-employeeEdit" action="employee.html" onsubmit="return formValidation()">
+
+        <label>Employee ID:</label><br>
+        <input type="text" id="empID" value="E001" readonly>
+
+        <br><br>
+
+        <label>Name:</label><br>
+       <input type="text" id="name" value="Rahim">
+       <span id="name-err" class="msg-err"></span>
+
+        <br><br>
+
+        <label>Email:</label><br>
+       <input type="email" id="email" value="rahim@gmail.com">
+       <span id="email-err" class="msg-err"></span>
+        <br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" id="phone" value="01712345678">
+        <span id="phone-err" class="msg-err"></span>
+
+        <br><br>
+
+        <label>Position:</label><br>
+        <select>
+            <option selected>Developer</option>
+            <option>Designer</option>
+            <option>Sales Executive</option>
+            <option>Customer Support</option>
+        </select>
+           <span id="position-err" class="msg-err"></span>
+        <br><br>
+
+        <label>Joining Date:</label><br>
+        <input type="date" id="joiningDate" value="2025-01-15">
+       <span id="date-err" class="msg-err"></span>
+
+        <br><br>
+
+<button type="submit" class="btn update">Update Employee</button>
+
+<button type="reset" class="btn reset">Reset</button>
+
+<a class="btn cancel" href="employee.html">Cancel</a>
+    </form>
+
+</div>
+   <script src="EmployeeEdit.js"></script>
+
+   <!-- Footer -->
+    <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+</body>
+</html>

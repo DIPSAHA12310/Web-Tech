@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Employee</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        body {
+            background: url("background 1.avif");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+      <header class="header">
+        <h2 class="">
+            <a class="brand" href="product.html">
+                Shop<span>Ease</span>
+            </a>
+        </h2>
+
+        <nav class = "link">
+            <span>Manager Panel</span>
+            <a class="logout-btn" href="product.html">Dashboard</a>
+            <a class="logout-btn" href="employee.html">Employee Management</a>
+            <a class="logout-btn" href="login.html">Logout</a>
+        </nav>
+
+    </header>
+
+    <h2 class="zame">Delete Employee</h2>
+
+
+    <form class="delete-form" action="Employee.html" onsubmit="return formValidation()">
+
+    <label>Employee ID:</label><br>
+    <input type="text" id="empID" value="E001">
+    <span id="id-err" class="msg-err"></span>
+
+    <br><br>
+
+    <label>Employee Name:</label><br>
+    <input type="text" id="empName" value="Rahim">
+    <span id="name-err" class="msg-err"></span>
+
+    <br><br>
+
+    <button type="submit" class="logout-btn">Confirm Delete</button>
+
+    <a href="employee.html">
+        <button type="button" class="logout-btn" >Cancel</button>
+    </a>
+
+</form>
+
+<script src="EmployeeDelete.js"></script>
+
+<!-- Footer -->
+    <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div>
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+</body>
+</html>
