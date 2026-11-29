@@ -1,0 +1,191 @@
+
+.first{
+    color: rgb(245, 152, 30);
+}
+.all{
+    color: #ffffff;
+    font-weight: 500;
+}
+.Header{
+       position: fixed;
+    top: 0;
+    left:0;
+    width: 100%;
+    background-color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    
+    
+}
+.Anchor{
+   
+    display: flex;
+   
+    
+    gap: 50px;
+    padding-top: 5px;
+    padding-right: 20px;
+    font-weight: bold;
+}
+.Anchor a{
+    
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+   
+}
+.Anchor a:hover{
+    background-color: blueviolet;
+}
+.Customer{
+    color: black;
+}
+
+
+
+
+#CheakoutForm{
+    background-color:  rgb(183, 202, 224);
+}
+
+
+
+
+ #addForm{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+ }
+
+.CartItem{
+     display: flex;
+   
+    padding-top: 30px;
+    
+}
+
+.Product {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+
+}
+
+.Product div {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.Product img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+.btn {
+    display: flex;
+    background-color: #f5981e;
+    color: white;
+   padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 18px auto 3px;
+    width: 120px;
+
+    
+}
+
+.btn:hover {
+   background-color: blueviolet;
+}
+
+
+
+
+
+#totalBox {
+    width: 60%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+   
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: olive;
+    color: white;
+}
+
+#totalBox h2 {
+    color: olive;
+    margin-bottom: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color:#1e293b;
+}
+
+
+form {
+    width: 350px;
+    padding: 25px;
+    margin: 30px auto 0;
+    border-radius: 10px;
+  
+}
+
+
+.Foot{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #334155;
+    color: white;
+    padding-top: 20px;
+    
+}
+
+
+/* ////// */
+
+.ADDClass {
+    border: 4px solid olive;
+    background-color:  rgb(183, 202, 224);
+    width: 350px;
+    margin:50px auto 0 ;
+    padding: 20px;
+}
+
+
+/* /////////////////Contact */
+
+#ContactForm {
+    width: 400px;
+    margin: 30px auto;
+}
+#ContactForm textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}

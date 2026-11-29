@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="./style/index.css">
+</head>
+
+<body style="background-image: url(./style/premium_photo-1676810460311-ec8595a97859.avif);" >
+
+    <div class="Header">
+       <div>
+         <h2 class="all"><span class="first">S</span>hopEase</h2>
+       </div>
+       <div class="Anchor">
+        <a href="./index.html"><span class="first">D</span>ashboard</a>
+        <a href="">Logout</a>
+         <a style="margin-right: 20px;" href="">Profile</a>
+          <a style="margin-right: 20px;" href="./Contact.html">Contact</a>
+       </div>
+    </div>
+   <div class="CartItem">
+     <div>
+        <h1 class="Customer">Customer Dashboard</h1>
+        <h4>Welcome Customer!</h4>
+    </div>
+   
+   </div>
+
+
+
+   <h2>Featured Product</h2>
+   <div class="Product">
+        <div>
+            <img src="./style/premium_photo-1673125287084-e90996bad505.avif" alt="">
+            <h4 id="T_shirt">T-shirt</h4>
+<h3>1000TK</h3>
+<a class="btn">ADD to Cart</a>
+        </div>
+       
+        <div>
+<img src="./style/premium_photo-1676810460311-ec8595a97859.avif" alt="">
+<h4>Casual Shirt</h4>
+<h3>400TK</h3>
+
+<a class="btn">ADD to Cart</a>
+        </div>
+        <div>
+              <img src="./style/premium_photo-1679503073879-9a21e20b7c20.avif" alt="">
+              <h4>Polo Shirt</h4>
+              <h3>700Tk</h3>
+    
+<a class="btn">ADD to Cart</a>
+
+        </div>
+        <div>
+            <img src="./style/premium_photo-1718913936342-eaafff98834b.avif" alt="">
+            <h4>Formal Shirt</h4>
+            <h3>500Tk</h3>
+<a class="btn">ADD to Cart</a>
+
+        </div>
+   </div>
+
+
+
+
+   <!-- ////////Hide Box/////////////// -->
+
+
+
+    <form  id="addForm" hidden>
+        <fieldset class="ADDClass">
+            <legend>Product </legend>
+            <label for="Product_Name">Product Name *</label>
+            <input type="text" name="Product_Name" id="Product_Name">
+            <br><br>
+            <label for="Product_Quantity">Product Quantity *</label>
+            
+            <input type="number" name="Product_Quantity" id="Product_Quantity" min="1">
+            <br><br>
+            <label for="Price">Price *</label>
+            <input type="text" id="Price">
+            <br>
+
+            <button id="submitBtn" type="submit" class="btn">ADD</button>
+
+
+            
+        </fieldset>
+    </form>
+
+
+
+    <!-- //////////////Cart Item Calculation/////////////// -->
+
+   <div id="totalBox" hidden>
+    <h2>Cart Details</h2>
+
+    <table>
+        <tr>
+            <th>Product Name</th>
+            <td id="showName"></td>
+        </tr>
+
+        <tr>
+            <th>Product Price</th>
+            <td id="showPrice"></td>
+        </tr>
+
+        <tr>
+            <th>Quantity</th>
+            <td id="showQuantity"></td>
+        </tr>
+
+        <tr>
+            <th>Total Price</th>
+            <td id="showTotal"></td>
+        </tr>
+
+       
+    </table>
+
+    <div class="Anchor">
+        <button class="btn" id="removeBtn">Remove</button>
+        <a class="btn" href="./Cheackout.html">Submit</a>
+    </div>
+</div>
+   
+
+
+   <footer class="Foot">
+    <div>
+        @ShopEase
+    </div>
+    <div style="margin-right: 20px;">
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+
+   <script src="./index.js"></script>
+   
+</body>
+
+</html>

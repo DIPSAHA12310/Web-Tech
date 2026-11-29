@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/index.css">
+</head>
+<body style="background-image:url(./style/background\ 1.avif) ;">
+
+     <div class="Header">
+       <div>
+         <h2 class="all"><span class="first">S</span>hopEase</h2>
+       </div>
+       <div class="Anchor">
+        <a href="./index.html">Dashboard</a>
+        <a href="./Cart.html">My Cart</a>
+        <a href="">Logout</a>
+         <a href="">Profile</a>
+         <a style="margin-right: 20px;" href="./Contact.html">Contact</a>
+       </div>
+    </div> 
+    <h1 style="padding-top: 35px; font-weight: bold;">Checkout Form</h1>
+    <form id="CheakoutForm" >
+        <label for="Name">Full name *</label>
+        <br>
+        <input id="FullName" type="text" placeholder="Enter your name">
+        <br><br>
+        <label for="Address">Address *</label>
+        <br>
+        <input type="text" name="name" id="Address" placeholder="Enter your address">
+        <br><br>
+         <label for="Phone">Phone Number *</label>
+
+         <br>
+         <input type="tel" name="Phone" id="Phone" placeholder="Enter Phone number" min="11" max="11" >
+ <br><br>
+ <label for="Payment">Payment Method</label>
+ 
+ <select id="Payment" name="Payment" >
+            <option value="">Cash on delivery</option>
+            <option value="bangladesh">bKash</option>
+            <option value="bangladesh">Nagad</option>
+
+           
+        </select>
+        <br><br>
+
+          <div class="ButtonSize">
+        <button type="submit" class="btn">Place Order</button>
+    </div>
+    </form>
+
+
+     <footer class="Foot">
+    <div>
+       @ShopEase
+    </div>
+    <div style="margin-right: 20px;">
+        © 2026 ShopEase. Designed with ❤️ for a better shopping experience.
+    </div>
+   </footer>
+
+   <script src="./index.js"></script>
+
+  
+</body>
+</html>
