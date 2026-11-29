@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<head>
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js" defer></script>
+</head>
+<body>
+      <header class="header1">
+           <h1>ShopEase</h1>
+      </header>
+    
+        
+    <form id="login"  class="abc">
+     
+               <label for="role">Select Role:</label>
+               <br>
+               <select name="role" id="role">
+                <option value="">Select Role</option>
+                <option value="Admin">Admin</option>
+                <option value="User">User</option>
+                <option value="Manager">Manager</option>
+                <option value="Inventory Manager">Inventory Manager</option>
+               </select>
+               <br>
+                 <span id="roleerror" class="error"></span>
+                 <br><br>
+
+               <label for="username">Username :</label> <br>
+               <input type="text" name="username" id="username">
+               <br>
+               <span id="usererror" class="error"></span>
+               <br><br>
+
+               <label for="pass">Password :</label> <br>
+               <input type="password" name="pass" id="pass">
+               <br>
+               <span id="passerror" class="error"></span>
+               <br>
+               <button type="button">Forgot password?</button>
+
+               <br><br>
+
+               <button type="submit" class="mbutton">Log in</button>
+               <br>
+              <p >Don't have an account?</p><a href="registration.html"> 
+                <p style="color: blue;">Register Now</p>  </a>
+               
+
+</form>
+    
+</body>

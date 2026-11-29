@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <link rel="stylesheet" href="style.css">
+       <script src="validation.js" defer></script>
+    </head>
+    <body>
+        <header class="header2">
+             <h2>ShopEase</h2>
+
+        <nav>
+            <a >Profile</a>
+            <a href="admindashboard.html">Dashboard</a>
+            <a href="muser.html">Manage Users</a>
+            <a href="login.html">Logout</a>
+            <a href="announce.html">Announcement</a>
+        </nav>
+        </header>
+
+        <form class="announcement" id="announce">
+         <h1>Add Announcement</h1>
+         <br>
+         <label for="anntitle">Announcement Title</label>
+         <br>
+         <input type="text" id="anntitle">
+         <br>
+         <span id="titleerror" class="error"></span>
+         <br>
+         <label for="anntype" >Announcement Type</label>
+         <br>
+         <select name="anntype" id="anntype">
+            <option value="">Select Announcement Type</option>
+            <option value="gn">General Notice</option>
+            <option value="mn">Maintenance Notice</option>
+            <option value="off">Offer Notice</option>
+         </select>
+         <br>
+         <span id="typeerror" class="error"></span>
+         <br>
+         <label for="annmessage">Announcement Message</label>
+         <br>
+         <textarea name="annmessage" id="annmessage"></textarea>
+         <br>
+         <span id="messageerror" class="error"></span>
+         <br>
+         <label for="date">Publish Date</label><br>
+         <input type="date" id="date"><br>
+         <span id="dateerror" class="error"></span>
+         <br>
+
+         <button class="mbutton" type="submit">Publish</button>
+         <button class="mbutton1" type="reset">Cancel</button>
+
+        </form>
+        <footer class="Foot">
+         <div>
+         @ShopEase
+         </div>
+         <div>
+         © 2026 ShopEase.Designed for a better shopping experience.
+         </div>
+         </footer>
+
+    </body>
+</html>
