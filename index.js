@@ -70,6 +70,7 @@ if(CheakoutForm){
     const FullName = document.getElementById("FullName")
 const Address = document.getElementById("Address")
 const Phone = document.getElementById("Phone")
+const PlaceBTN =document.getElementById("PlaceBTN")
 CheakoutForm.addEventListener("submit",function(event){
     event.preventDefault()
     if(!FullName.value || !Address.value ||! Phone.value){
@@ -78,11 +79,16 @@ CheakoutForm.addEventListener("submit",function(event){
      else if (Phone.value.length !== 11) {
             alert("Please Enter Valid Phone Number");
         }
-        else {
-            alert("Checkout Successfully");
-        }
+        // else if {
+        //     alert("Checkout Successfully");
+        // }
+        PlaceBTN.addEventListener("click" ,function(){
+    CheakoutForm.innerHTML="Order Successfull"
 })
+})
+
 }
+
 
 if(PasswordForm){
     const email = document.getElementById("email")
@@ -115,15 +121,17 @@ if(ContactForm){
     const Message = document.getElementById("Message");
 
     ContactForm.addEventListener("submit",function(event){
-        event.preventDefault();
 
         if(!ContactName.value || !ContactEmail.value || !Subject.value || !Message.value){
+            event.preventDefault();
             alert("Please Fill Out the Form");
         }
         else if(ContactName.value.length < 3){
+            event.preventDefault();
             alert("Name Must Contain 3 Characters");
         }
         else if(Message.value.length < 10){
+            event.preventDefault();
             alert("Message Must Contain 10 Characters");
         }
         else{
