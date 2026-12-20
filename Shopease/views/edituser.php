@@ -29,25 +29,27 @@
                </select>
                <br>
                <span id="roleerror" class="error"></span>
+               <span class="error"><?php echo $_SESSION['roleErrMsg'] ?? ""; ?></span>
                <br>
           
          <label for="uname">Username</label>
          <input type="text" id="uname"  name="username" value="<?php echo htmlspecialchars($user['username']); ?>">
          <br>
            <span id="usererror" class="error"></span>
+           <span class="error"><?php echo $_SESSION['usernameErrMsg'] ?? ""; ?></span>
          <br>
 
          <label for="nemail">Email</label>
           <input type="email" id="nemail"  name="email" value="<?php echo htmlspecialchars($user['email'] ?? ''); ?>">
           <br>
           <span id="emailerror" class="error"></span>
+          <span class="error"><?php echo $_SESSION['emailErrMsg'] ?? ""; ?></span>
           <br>
 
           <div class="buttoncon">
           <button class="mbutton" type="submit">Update</button>
           <button class="mbutton1" type="reset">Reset</button>
-        </div>
-         
+        </div>    
 
         </form>
         <footer class="Foot">

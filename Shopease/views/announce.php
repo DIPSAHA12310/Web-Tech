@@ -24,7 +24,7 @@
          <br>
          <input type="text" id="anntitle" name="anntitle">
          <br>
-         <span id="titleerror" class="error"></span>
+         <span id="titleerror" class="error"> <?php echo $_SESSION['titleErrMsg'] ?? ""; ?></span>
          <br>
          <label for="anntype" >Announcement Type</label>
          <br>
@@ -35,17 +35,17 @@
             <option value="off">Offer Notice</option>
          </select>
          <br>
-         <span id="typeerror" class="error"></span>
+         <span id="typeerror" class="error"><?php echo $_SESSION['typeErrMsg'] ?? ""; ?></span>
          <br>
          <label for="annmessage">Announcement Message</label>
          <br>
          <textarea name="annmessage" id="annmessage"></textarea>
          <br>
-         <span id="messageerror" class="error"></span>
+         <span id="messageerror" class="error"> <?php echo $_SESSION['messageErrMsg'] ?? ""; ?></span>
          <br>
          <label for="date">Publish Date</label><br>
          <input type="date" id="date" name= "date"><br>
-         <span id="dateerror" class="error"></span>
+         <span id="dateerror" class="error">  <?php echo $_SESSION['dateErrMsg'] ?? ""; ?></span>
          <br>
 
          <button class="mbutton" type="submit">Publish</button>

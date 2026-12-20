@@ -32,33 +32,35 @@
                 <option value="Inventory Manager">Inventory Manager</option>
                </select>
                <br>
-               <span id="roleerror" class="error"></span><br>
+               <span id="roleerror" class="error"><?php echo $_SESSION['roleErrMsg'] ?? ""; ?></span><br>
                <label for="username">Username </label> <br>
                <input type="text"  name="username" id="username">
                <br>
-               <span id="usererror" class="error"></span>
+               <span id="usererror" class="error"><?php echo $_SESSION['usernameErrMsg'] ?? ""; ?></span>
                <br>
 
                <label for="email">Email Address </label> <br>
                <input type="email"  name="email" id="email">
                <br>
-               <span id="emailerror" class="error"></span>
+               <span id="emailerror" class="error"><?php echo $_SESSION['emailErrMsg'] ?? ""; ?></span>
                <br>
 
                <label for="pass">Password :</label> <br>
                <input type="password" placeholder="Create your password" name="pass" id="pass">
             
                <br>
-               <span id="passerror" class="error"></span>
+               <span id="passerror" class="error"><?php echo $_SESSION['passwordErrMsg'] ?? ""; ?></span>
                <br>
                 <label for="npass">Confirm Password :</label> <br>
                 <input type="password" placeholder="Re-enter your password" name="npass" id="npass">
                  <br>
-                <span id="npasserror" class="error"></span>
+                <span id="npasserror" class="error"><?php echo $_SESSION['npasswordErrMsg'] ?? ""; ?></span>
                  
                 <br>
                 <button class="mbutton" type="submit" >Add user</button>
                 <button class="mbutton1" type="reset">Cancel</button>
+
+                        </form>
 
         </form>
 
