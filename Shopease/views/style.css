@@ -1,0 +1,162 @@
+ .abc{
+        background-color: rgb(183, 202, 224);
+        width: 350px;
+        height: 300px;
+        margin: 50px auto;
+        padding: 50px;
+        border: 5px solid rgb(18, 18, 18);
+        border-radius: 10px;
+      }
+
+   p{
+        display: inline;
+      }
+
+.header1{
+     color: rgb(90, 36, 182);
+    text-align: center;
+
+}
+
+.header2{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    display: flex;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+h2{
+    margin: 0;
+}
+    nav {
+        margin-left:auto ;
+    }
+
+    nav a {
+        color: white;
+        margin-left: 15px;
+        padding: 5px;
+    }
+    nav a:hover {
+    background-color: rgb(118, 101, 192);
+}
+body{
+   
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url("background.avif");
+    background-repeat: no-repeat;
+    background-size:cover;
+    
+}
+form{
+    margin-top: 50px;
+    padding: 25px;
+    
+}
+
+.boxs{
+    margin-top: 15px;
+}
+.box{
+    display: inline-block;
+    background-color: white;
+    width: 25%;
+    padding: 10px;
+    margin-right: 15px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+    text-align: left;
+    padding: 10px;
+}
+td{
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
+
+.mbutton{
+    background-color: rgb(209, 194, 194);
+    padding: 10px;
+    color: black;
+    margin-top: 10px;
+    display: inline-block;
+}
+.mbutton:hover{
+    background-color:  rgb(118, 101, 192);
+}
+
+.mbutton1{
+    background-color: rgb(209, 194, 194);
+    padding: 10px;
+    color: black;
+    margin-top: 10px;
+    display: inline-block;
+}
+.mbutton1:hover{
+    background-color: red;
+}
+
+.buttoncon{
+    text-align: right;
+}
+
+.adduser{
+    background-color: rgb(183, 202, 224);
+    width:25% ;
+    border-radius: 10px;
+    margin: 50px auto;
+    border: 5px solid rgb(18, 18, 18);
+}
+  .edituser{
+        background-color: rgb(183, 202, 224);
+        width: 250px;
+        height: 200px;
+        margin: 120px auto;
+        padding: 20px 50px 50px 50px;
+        border: 5px solid rgb(18, 18, 18);
+        border-radius: 10px;
+      }
+
+      .announcement {
+    background-color: rgb(183, 202, 224);
+    width: 500px;
+    padding: 25px;
+    margin: 120px auto 30px;
+    border: 5px solid rgb(18, 18, 18);
+    border-radius: 8px;
+}
+
+ .error{
+        color: red;
+      }
+
+.Foot{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #334155;
+    color: white;
+    padding-top: 10px;
+    
+   
+}
